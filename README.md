@@ -1,5 +1,6 @@
 ## MiniDaw
-<img width="1920" height="963" alt="image" src="https://github.com/user-attachments/assets/1ff3e275-7318-4251-bc9c-fe5087a59774" />
+<img width="1250" height="857" alt="image" src="https://github.com/user-attachments/assets/945f2364-df6b-4b73-b85f-b88b5e140aa0" />
+
 
 
 > A lightweight Digital Audio Workstation (DAW) for [briefly state your goal, e.g., sketching beats, sequencing MIDI/audio tracks, or experimenting with audio synthesis].
